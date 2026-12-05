@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f8f7f4" />
+    <meta
+      name="description"
+      content="Explore thoughtful websites and find inspiration for your business with Ki Forge, an independent web design studio."
+    />
+    <title>Ki Forge — Thoughtful Websites for Businesses</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script defer src="assets/js/config.js"></script>
+    <script defer src="assets/js/projects.js"></script>
+    <script defer src="assets/js/main.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#home" aria-label="Ki Forge home"
+          ><span class="brand-mark">K<span>·</span></span
+          ><span class="brand-name"
+            >KI FORGE<small>DESIGN STUDIO</small></span
+          ></a
+        >
+        <nav class="desktop-nav" aria-label="Main navigation">
+          <a href="#home">Home</a
+          ><a class="active" href="#explore">Explore websites</a
+          ><a href="#about">About</a><a href="#contact">Contact</a>
+        </nav>
+        <div class="header-actions">
+         <a class="header-contact"
+   href="https://wa.me/2348162376945?text=Hello%20Ki%20Forge%2C%20I%20visited%20your%20portfolio%20and%20I%27m%20interested%20in%20discussing%20a%20website%20project.%20I%27d%20do%20have%20something%20in%20mind."
+   target="_blank"
+   rel="noopener noreferrer">
+   Let's talk <i class="bi bi-arrow-up-right"></i>
+</a><button
+            class="mobile-menu"
+            type="button"
+            aria-label="Open navigation"
+            aria-expanded="false"
+          >
+            <i class="bi bi-list"></i>
+          </button>
+        </div>
+      </div>
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="#home">Home</a><a href="#explore">Explore websites</a
+        ><a href="#about">About</a><a href="#contact">Contact</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="eyebrow-line"></span>A LITTLE INSPIRATION GOES A LONG
+            WAY
+          </div>
+          <h1>Find the right website<br />for your <em>business.</em></h1>
+          <p>
+            Explore thoughtful designs, discover what&apos;s possible, and find
+            the spark for your next digital presence.
+          </p>
+          <form class="search-form" role="search">
+            <i class="bi bi-search search-icon" aria-hidden="true"></i
+            ><label class="sr-only" for="site-search"
+              >Search websites, categories, and business types</label
+            ><input
+              id="site-search"
+              type="search"
+              placeholder="Search websites, categories, business types..."
+              autocomplete="off"
+            /><button
+              class="search-clear"
+              type="button"
+              aria-label="Clear search"
+              hidden
+            >
+              <i class="bi bi-x-lg"></i></button
+            ><button class="search-submit" type="submit" aria-label="Search">
+              <i class="bi bi-arrow-right"></i>
+            </button>
+            <div
+              class="suggestions"
+              role="listbox"
+              aria-label="Search suggestions"
+              hidden
+            ></div>
+          </form>
+          <div class="popular-searches">
+            <span>Popular:</span
+            ><button type="button" data-query="Restaurant">Restaurant</button
+            ><button type="button" data-query="Online store">
+              Online store</button
+            ><button type="button" data-query="Furniture">Furniture</button>
+          </div>
+        </div>
+      </section>
+      <section class="collection" id="explore">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow">
+              <span class="eyebrow-line"></span>THE COLLECTION
+            </div>
+            <h2>A good place to <em>start.</em></h2>
+          </div>
+          <p class="section-note">
+            A few recent projects, each made<br />for a business with a story to
+            tell.
+          </p>
+        </div>
+        <div class="category-strip" aria-label="Filter websites by category">
+          <button
+            class="category selected"
+            type="button"
+            data-category="All websites"
+          >
+            <span class="category-icon"><i class="bi bi-grid"></i></span
+            ><span class="category-text">All websites</span>
+          </button>
+          <button class="category" type="button" data-category="Landing pages">
+            <span class="category-icon"><i class="bi bi-window"></i></span
+            ><span class="category-text">Landing pages</span>
+          </button>
+          <button
+            class="category"
+            type="button"
+            data-category="Business websites"
+          >
+            <span class="category-icon"><i class="bi bi-buildings"></i></span
+            ><span class="category-text">Business websites</span>
+          </button>
+          <button class="category" type="button" data-category="E-commerce">
+            <span class="category-icon"><i class="bi bi-bag"></i></span
+            ><span class="category-text">E-commerce</span>
+          </button>
+          <button
+            class="category"
+            type="button"
+            data-category="Restaurant &amp; catering"
+          >
+            <span class="category-icon"><i class="bi bi-cup-hot"></i></span
+            ><span class="category-text">Restaurant &amp; catering</span>
+          </button>
+          <button
+            class="category"
+            type="button"
+            data-category="Fashion &amp; boutique"
+          >
+            <span class="category-icon"><i class="bi bi-handbag"></i></span
+            ><span class="category-text">Fashion &amp; boutique</span>
+          </button>
+          <button
+            class="category"
+            type="button"
+            data-category="Furniture websites"
+          >
+            <span class="category-icon"><i class="bi bi-lamp"></i></span
+            ><span class="category-text">Furniture websites</span>
+          </button>
+          <button
+            class="category"
+            type="button"
+            data-category="Personal portfolios"
+          >
+            <span class="category-icon"
+              ><i class="bi bi-person-workspace"></i></span
+            ><span class="category-text">Personal portfolios</span>
+          </button>
+          <button
+            class="category"
+            type="button"
+            data-category="Corporate websites"
+          >
+            <span class="category-icon"><i class="bi bi-briefcase"></i></span
+            ><span class="category-text">Corporate websites</span>
+          </button>
+        </div>
+        <div class="gallery-toolbar" id="gallery-toolbar">
+          <p class="results-label">
+            Showing <strong id="result-count">3 websites</strong>
+          </p>
+          <span class="sort-label"
+            ><i class="bi bi-stars"></i>Curated for you</span
+          >
+        </div>
+        <div class="project-grid" id="project-grid" aria-live="polite"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <span class="empty-icon"><i class="bi bi-search"></i></span>
+          <h3>No websites found just yet.</h3>
+          <p>Try another search or explore all of our work.</p>
+          <button type="button" id="reset-filters">
+            Show all websites <i class="bi bi-arrow-right"></i>
+          </button>
+        </div>
+      </section>
+      <section class="about-section" id="about">
+        <div class="about-index">A NOTE FROM THE STUDIO <span>— 01</span></div>
+        <div class="about-content">
+          <h2>Good websites make<br />businesses <em>stand out.</em></h2>
+          <p>
+            Ki Forge is an independent web design and development studio for
+            businesses ready to make a thoughtful first impression online. We
+            bring clear strategy, considered design, and practical development
+            together to create websites that feel like your brand and make the
+            next step easy for your customers.
+          </p>
+          <p>
+            From the first conversation to launch, we keep the process
+            collaborative and focused—building responsive experiences around
+            what your business actually needs, not a one-size-fits-all template.
+          </p>
+          <a href="#contact" class="text-link"
+            >A little about how we work <i class="bi bi-arrow-up-right"></i
+          ></a>
+        </div>
+        <div class="about-stamp" aria-hidden="true">
+          <span>THOUGHTFULLY<br />MADE, ALWAYS</span
+          ><i class="bi bi-asterisk"></i>
+        </div>
+      </section>
+      <section class="contact-section" id="contact">
+        <div class="contact-left">
+          <div class="eyebrow">
+            <span class="eyebrow-line"></span>YOUR NEXT CHAPTER
+          </div>
+          <h2>Have a business that<br />needs a <em>website?</em></h2>
+        </div>
+        <div class="contact-right">
+          <p>
+            Let&apos;s create a professional online presence for your brand.
+            Tell us a little about what you have in mind.
+          </p>
+          <a
+    class="contact-button"
+    id="contact-whatsapp"
+    href="https://wa.me/2348162376945?text=Hello%20Ki%20Forge%2C%20I%27m%20interested%20in%20your%20web%20development%20services.%20I%20have%20a%20project%20I%27d%20like%20to%20discuss%20with%20you."
+    target="_blank"
+    rel="noopener noreferrer"
+>
+    Message us on WhatsApp <i class="bi bi-arrow-up-right"></i>
+</a>
+
+<a
+    class="email-link"
+    id="contact-email"
+    href="mailto:kiforge001@gmail.com"
+>
+    Send us an email
+</a>
+        </div>
+        <div class="contact-watermark" aria-hidden="true">K.</div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#home"
+        ><span class="brand-mark">K<span>·</span></span
+        ><span class="brand-name">KI FORGE<small>DESIGN STUDIO</small></span></a
+      >
+      <p class="footer-description">
+        Thoughtful websites for<br />businesses going places.
+      </p>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#explore">Explore</a><a href="#about">About</a
+        ><a href="#contact">Contact</a>
+      </nav>
+      <div
+        class="footer-socials"
+        id="footer-socials"
+        aria-label="Social media"
+      ></div>
+      <p class="copyright">
+        © <span id="copyright-year"></span> Ki Forge Studio
+      </p>
+      <a class="back-top" href="#home" aria-label="Back to top"
+        ><i class="bi bi-arrow-up"></i
+      ></a>
+    </footer>
+    <div class="modal-backdrop" id="project-modal" hidden>
+      <div
+        class="project-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modal-title"
+      >
+        <button class="modal-close" type="button" aria-label="Close details">
+          <i class="bi bi-x-lg"></i>
+        </button>
+        <div class="modal-image"></div>
+        <div class="modal-body">
+          <span class="modal-category"></span>
+          <h2 id="modal-title"></h2>
+          <p class="modal-description"></p>
+          <div class="modal-features"></div>
+          <a class="modal-link" target="_blank" rel="noreferrer"
+            >View project <i class="bi bi-arrow-up-right"></i
+          ></a>
+          <p class="modal-note"></p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
